@@ -3,7 +3,8 @@
 
 My app helps gamers on a budget decide which Steam games to buy by comparing prices, player ratings, and the amount of gameplay they can get for their money.
 
-> A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
+> A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026). https://colab.research.google.com/github/krisharma192/Steam_Deal_Finder/blob/main/steam_best_game_picker.ipynb#scrollTo=2Y1Q7uPC9BxX
+> 
 
 ## Problem
 Buying video games can be expensive, especially for gamers on a budget. With thousands of games available on Steam, it can be difficult to find affordable games that are highly rated and provide enough gameplay to be worth the money. My app helps gamers compare their options and find games that offer the best value.
